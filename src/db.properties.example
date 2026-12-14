@@ -1,0 +1,8 @@
+# =============================================================
+#  Ornek Veritabani Baglanti Ayarlari
+#  Bu dosyayi 'db.properties' adiyla kopyalayip kendi MySQL
+#  kullanici adi ve sifrenizi yazin.
+# =============================================================
+db.url=jdbc:mysql://localhost:3306/afet112?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Europe/Istanbul&characterEncoding=UTF-8
+db.kullanici=root
+db.sifre=MYSQL_SIFRENIZI_BURAYA_YAZIN

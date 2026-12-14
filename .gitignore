@@ -1,0 +1,13 @@
+# Derlenen Java siniflari
+bin/
+*.class
+
+# Kisisel veritabani sifresi (repoya yuklenmez; yerine src/db.properties.example kullanilir)
+src/db.properties
+
+# Eclipse / IDE gecici ayarlari ve sistem dosyalari
+.settings/
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
